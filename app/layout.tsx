@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   width: "device-width", initialScale: 1, viewportFit: "cover",
-  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#16293f" }, { media: "(prefers-color-scheme: dark)", color: "#0e1420" }],
+  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#101012" }, { media: "(prefers-color-scheme: dark)", color: "#0a0a0b" }],
 };
 
 const jsonLd = {
